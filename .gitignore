@@ -1,0 +1,13 @@
+# reference sources (have their own git repositories)
+POWHEG-BOX-V2/
+
+# builds
+build/
+
+# outputs of reference runs: only input cards, stat files and summaries are kept
+reference/*/*
+!reference/*/powheg.input
+!reference/*/pwg-stat.dat
+
+# plots
+plots/
