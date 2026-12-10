@@ -3,6 +3,8 @@ POWHEG-BOX-V2/
 
 # builds
 build/
+obj/
+lib/
 
 # outputs of reference runs: only input cards, stat files and summaries are kept
 reference/*/*
